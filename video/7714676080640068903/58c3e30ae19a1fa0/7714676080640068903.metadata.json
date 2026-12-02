@@ -1,0 +1,438 @@
+{
+  "id": "7714676080640068903",
+  "desc": "Claude Code is accused of burying an unrequested home security restriction in another commit. @anorthwall calls it sabotage after asking Gemini Neon to audit his home app. The response he shared attributes the change to a September 6 Claude Opus 5 session and calls hiding it in unrelated work an error. It quotes a rule against inferring identity, ethnicity, age, gender or intent, while saying camera intelligence still works and rejecting sabotage. You shouldn't have to audit unrelated changes to find new rules for your cameras #Claude #ClaudeCode #Anthropic #HomeSecurity #AICoding",
+  "createTime": "1796212989",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7714676080640068903",
+    "height": 1024,
+    "width": 576,
+    "duration": 8,
+    "ratio": "540p",
+    "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-4864-euttp/o8QwQFr4ABf5D2DCQfQ9RmHQEHCkyEy9n4jEBR~tplv-tiktokx-origin.image?dr=9636&x-expires=1796396400&x-signature=pdhd9r%2Fg0U4m2WqQmEWu5fnheBI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "originCover": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-4864-euttp/oEDgkeBAPgeDGvhgFtlIJ7DMJGILgfXJWzHxmB~tplv-tiktokx-origin.image?dr=9636&x-expires=1796396400&x-signature=87FQcd%2FOiZRGVSZkhZSAyxv5%2BvY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "dynamicCover": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-4864-euttp/ow8bCACcBIoR5Q5jETiBm9Be8BfFr6DIioQSwE~tplv-tiktokx-origin.image?dr=9636&x-expires=1796396400&x-signature=nESooReE5idWOabzvXs%2BJvoJ7Ks%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "playAddr": "https://v16-webapp-prime.us.tiktok.com/video/tos/useast2a/tos-useast2a-ve-4864-euttp/o4jc5EfSmEEB5CB0weQbITiisOs8lrQRBDDABY/?a=1988&bti=ODszNWYuMDE6&&bt=108&ft=4KJMyMzm8Zmo00HnOC4jVxaedpWrKsd.&mime_type=video_mp4&rc=NTw1ZzRlNjs4O2dmN2hmaEBpanZnN3M5cnkzZjQzZjM2NUAzXzIzX2NeNS8xMV5hXzA1YSNwNGdiMmRjZTVhLS1kLTNzcw%3D%3D&expire=1796396810&l=20261202150642FE9BEF0E5BA21A75896C&ply_type=2&policy=2&signature=97876ce7071117c3585904722bf2b2b5&tk=tt_chain_token&btag=e000b0000",
+    "downloadAddr": "https://v16-webapp-prime.us.tiktok.com/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oURTI5iWdSme98PQDCBEEjE5BcrQCB4wGAibfK/?a=1988&bti=ODszNWYuMDE6&&bt=134&ft=4KJMyMzm8Zmo00HnOC4jVxaedpWrKsd.&mime_type=video_mp4&rc=Omk8Ojw1NjU2NjU0NGZkN0BpanZnN3M5cnkzZjQzZjM2NUAtYS9fNi9eNWAxNjEzYV4vYSNwNGdiMmRjZTVhLS1kLTNzcw%3D%3D&expire=1796396810&l=20261202150642FE9BEF0E5BA21A75896C&ply_type=2&policy=2&signature=b186ab9700191200334c88603b8f3d89&tk=tt_chain_token&btag=e000b0000",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": "",
+    "bitrate": 111197,
+    "encodedType": "normal",
+    "format": "mp4",
+    "videoQuality": "normal",
+    "encodeUserTag": "",
+    "codecType": "h264",
+    "definition": "540p",
+    "subtitleInfos": [],
+    "zoomCover": {
+      "240": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-4864-euttp/o8QwQFr4ABf5D2DCQfQ9RmHQEHCkyEy9n4jEBR~tplv-photomode-zoomcover:240:240.jpeg?dr=9616&x-expires=1796396400&x-signature=i%2F%2FFrXO2XalR8FsEoD7%2FnKBHyeE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5&ftpl=1",
+      "480": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-4864-euttp/o8QwQFr4ABf5D2DCQfQ9RmHQEHCkyEy9n4jEBR~tplv-photomode-zoomcover:480:480.jpeg?dr=9616&x-expires=1796396400&x-signature=%2FXVX7IJQi0ODGI2hk1b4f2FkP%2Bk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5&ftpl=1",
+      "720": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-4864-euttp/o8QwQFr4ABf5D2DCQfQ9RmHQEHCkyEy9n4jEBR~tplv-photomode-zoomcover:720:720.jpeg?dr=9616&x-expires=1796396400&x-signature=XvRrA%2BiazRLEh%2FLSrqMPP6LFdh4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5&ftpl=1",
+      "960": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-4864-euttp/o8QwQFr4ABf5D2DCQfQ9RmHQEHCkyEy9n4jEBR~tplv-photomode-zoomcover:960:960.jpeg?dr=9616&x-expires=1796396400&x-signature=uSknhMQArOrrLzDCZLZbgA%2F5iUw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5&ftpl=1"
+    },
+    "volumeInfo": {
+      "Loudness": -13.3,
+      "Peak": 0.40272
+    },
+    "bitrateInfo": [
+      {
+        "Bitrate": 111197,
+        "QualityType": 20,
+        "BitrateFPS": 30,
+        "GearName": "normal_540_0",
+        "PlayAddr": {
+          "DataSize": "111197",
+          "Width": 576,
+          "Height": 1024,
+          "Uri": "v26300gc0001dc80hvfog65pe4jd7ssg",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/useast2a/tos-useast2a-ve-4864-euttp/o4jc5EfSmEEB5CB0weQbITiisOs8lrQRBDDABY/?a=1988&bti=ODszNWYuMDE6&&bt=108&ft=4KJMyMzm8Zmo00HnOC4jVxaedpWrKsd.&mime_type=video_mp4&rc=NTw1ZzRlNjs4O2dmN2hmaEBpanZnN3M5cnkzZjQzZjM2NUAzXzIzX2NeNS8xMV5hXzA1YSNwNGdiMmRjZTVhLS1kLTNzcw%3D%3D&expire=1796396810&l=20261202150642FE9BEF0E5BA21A75896C&ply_type=2&policy=2&signature=97876ce7071117c3585904722bf2b2b5&tk=tt_chain_token&btag=e000b0000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/useast2a/tos-useast2a-ve-4864-euttp/o4jc5EfSmEEB5CB0weQbITiisOs8lrQRBDDABY/?a=1988&bti=ODszNWYuMDE6&&bt=108&ft=4KJMyMzm8Zmo00HnOC4jVxaedpWrKsd.&mime_type=video_mp4&rc=NTw1ZzRlNjs4O2dmN2hmaEBpanZnN3M5cnkzZjQzZjM2NUAzXzIzX2NeNS8xMV5hXzA1YSNwNGdiMmRjZTVhLS1kLTNzcw%3D%3D&expire=1796396810&l=20261202150642FE9BEF0E5BA21A75896C&ply_type=2&policy=2&signature=97876ce7071117c3585904722bf2b2b5&tk=tt_chain_token&btag=e000b0000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=8e3cbed4ac4d482588a3fbb16d52b962&is_play_url=1&item_id=7714676080640068903&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHRoYXRsZXYvdmlkZW8vNzcxNDY3NjA4MDY0MDA2ODkwMyYyMDI2MTIwMjE1MDY0MkZFOUJFRjBFNUJBMjFBNzU4OTZDJjE3OTYyMjQwMDImMzNkYWZiZTA0OTkw&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmRiMzBlN2NhODFkMjgxZWRmZmYwODMxNzgxOWM2NTY4&tk=tt_chain_token&video_id=v26300gc0001dc80hvfog65pe4jd7ssg"
+          ],
+          "UrlKey": "v26300gc0001dc80hvfog65pe4jd7ssg_h264_540p_111197",
+          "FileHash": "a2fe5df3f6030b8322b4031886ace547",
+          "FileCs": "c:0-8225-a012"
+        },
+        "CodecType": "h264",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 91.056, \"v960\": 92.315, \"v864\": 93.871, \"v720\": 93.655}, \"ori\": {\"v1080\": 82.98, \"v960\": 87.886, \"v864\": 88.624, \"v720\": 91.692}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 77643}, {\\\"time\\\": 2, \\\"offset\\\": 82308}, {\\\"time\\\": 3, \\\"offset\\\": 87259}, {\\\"time\\\": 4, \\\"offset\\\": 91967}, {\\\"time\\\": 5, \\\"offset\\\": 96911}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 91.056, \\\"v960\\\": 92.315, \\\"v864\\\": 93.871, \\\"v720\\\": 93.655}, \\\"ori\\\": {\\\"v1080\\\": 82.98, \\\"v960\\\": 87.886, \\\"v864\\\": 88.624, \\\"v720\\\": 91.692}}}\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"25b3faebdda74a9e438e851988a6efcc\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":32866}"
+      },
+      {
+        "Bitrate": 88305,
+        "QualityType": 25,
+        "BitrateFPS": 30,
+        "GearName": "lowest_540_0",
+        "PlayAddr": {
+          "DataSize": "88305",
+          "Width": 576,
+          "Height": 1024,
+          "Uri": "v26300gc0001dc80hvfog65pe4jd7ssg",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oQEImECDQEjXDc58BifSArBBLWEz5iwTRPbeBQ/?a=1988&bti=ODszNWYuMDE6&&bt=86&ft=4KJMyMzm8Zmo00HnOC4jVxaedpWrKsd.&mime_type=video_mp4&rc=Ozw5OTU7NjM3MzZlaTpoOEBpanZnN3M5cnkzZjQzZjM2NUAyNjRjM14wNmMxNTEzLjZgYSNwNGdiMmRjZTVhLS1kLTNzcw%3D%3D&expire=1796396810&l=20261202150642FE9BEF0E5BA21A75896C&ply_type=2&policy=2&signature=ae67fd0bf6e077086c16fb821f8fc9f9&tk=tt_chain_token&btag=e000b0000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oQEImECDQEjXDc58BifSArBBLWEz5iwTRPbeBQ/?a=1988&bti=ODszNWYuMDE6&&bt=86&ft=4KJMyMzm8Zmo00HnOC4jVxaedpWrKsd.&mime_type=video_mp4&rc=Ozw5OTU7NjM3MzZlaTpoOEBpanZnN3M5cnkzZjQzZjM2NUAyNjRjM14wNmMxNTEzLjZgYSNwNGdiMmRjZTVhLS1kLTNzcw%3D%3D&expire=1796396810&l=20261202150642FE9BEF0E5BA21A75896C&ply_type=2&policy=2&signature=ae67fd0bf6e077086c16fb821f8fc9f9&tk=tt_chain_token&btag=e000b0000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=c59e176f4b8340f49033a862f6769958&is_play_url=1&item_id=7714676080640068903&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHRoYXRsZXYvdmlkZW8vNzcxNDY3NjA4MDY0MDA2ODkwMyYyMDI2MTIwMjE1MDY0MkZFOUJFRjBFNUJBMjFBNzU4OTZDJjE3OTYyMjQwMDImMzNkYWZiZTA0OTkw&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmEyMjczNDU4MjQ4YzBjNTIwOGUyZjU0Yjk5MmMxODFl&tk=tt_chain_token&video_id=v26300gc0001dc80hvfog65pe4jd7ssg"
+          ],
+          "UrlKey": "v26300gc0001dc80hvfog65pe4jd7ssg_h264_540p_88305",
+          "FileHash": "2d516ebd2c6c4891f588118daa23034c",
+          "FileCs": "c:0-8225-a08d"
+        },
+        "CodecType": "h264",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 84.293, \"v960\": 87.287, \"v864\": 88.921, \"v720\": 89.327}, \"ori\": {\"v1080\": 78.476, \"v960\": 84.399, \"v864\": 84.331, \"v720\": 88.436}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 54962}, {\\\"time\\\": 2, \\\"offset\\\": 59598}, {\\\"time\\\": 3, \\\"offset\\\": 64518}, {\\\"time\\\": 4, \\\"offset\\\": 69197}, {\\\"time\\\": 5, \\\"offset\\\": 74110}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 84.293, \\\"v960\\\": 87.287, \\\"v864\\\": 88.921, \\\"v720\\\": 89.327}, \\\"ori\\\": {\\\"v1080\\\": 78.476, \\\"v960\\\": 84.399, \\\"v864\\\": 84.331, \\\"v720\\\": 88.436}}}\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"25b3faebdda74a9e438e851988a6efcc\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":32866}"
+      }
+    ],
+    "size": "111197",
+    "VQScore": "0",
+    "claInfo": {
+      "hasOriginalAudio": false,
+      "enableAutoCaption": true,
+      "captionInfos": [],
+      "noCaptionReason": 3
+    },
+    "videoID": "v26300gc0001dc80hvfog65pe4jd7ssg",
+    "PlayAddrStruct": {
+      "DataSize": "111197",
+      "Width": 576,
+      "Height": 1024,
+      "Uri": "v26300gc0001dc80hvfog65pe4jd7ssg",
+      "UrlList": [
+        "https://v16-webapp-prime.us.tiktok.com/video/tos/useast2a/tos-useast2a-ve-4864-euttp/o4jc5EfSmEEB5CB0weQbITiisOs8lrQRBDDABY/?a=1988&bti=ODszNWYuMDE6&&bt=108&ft=4KJMyMzm8Zmo00HnOC4jVxaedpWrKsd.&mime_type=video_mp4&rc=NTw1ZzRlNjs4O2dmN2hmaEBpanZnN3M5cnkzZjQzZjM2NUAzXzIzX2NeNS8xMV5hXzA1YSNwNGdiMmRjZTVhLS1kLTNzcw%3D%3D&expire=1796396810&l=20261202150642FE9BEF0E5BA21A75896C&ply_type=2&policy=2&signature=97876ce7071117c3585904722bf2b2b5&tk=tt_chain_token&btag=e000b0000",
+        "https://v19-webapp-prime.us.tiktok.com/video/tos/useast2a/tos-useast2a-ve-4864-euttp/o4jc5EfSmEEB5CB0weQbITiisOs8lrQRBDDABY/?a=1988&bti=ODszNWYuMDE6&&bt=108&ft=4KJMyMzm8Zmo00HnOC4jVxaedpWrKsd.&mime_type=video_mp4&rc=NTw1ZzRlNjs4O2dmN2hmaEBpanZnN3M5cnkzZjQzZjM2NUAzXzIzX2NeNS8xMV5hXzA1YSNwNGdiMmRjZTVhLS1kLTNzcw%3D%3D&expire=1796396810&l=20261202150642FE9BEF0E5BA21A75896C&ply_type=2&policy=2&signature=97876ce7071117c3585904722bf2b2b5&tk=tt_chain_token&btag=e000b0000",
+        "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=8e3cbed4ac4d482588a3fbb16d52b962&is_play_url=1&item_id=7714676080640068903&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHRoYXRsZXYvdmlkZW8vNzcxNDY3NjA4MDY0MDA2ODkwMyYyMDI2MTIwMjE1MDY0MkZFOUJFRjBFNUJBMjFBNzU4OTZDJjE3OTYyMjQwMDImMzNkYWZiZTA0OTkw&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmRiMzBlN2NhODFkMjgxZWRmZmYwODMxNzgxOWM2NTY4&tk=tt_chain_token&video_id=v26300gc0001dc80hvfog65pe4jd7ssg"
+      ],
+      "UrlKey": "v26300gc0001dc80hvfog65pe4jd7ssg_h264_540p_111197",
+      "FileHash": "a2fe5df3f6030b8322b4031886ace547",
+      "FileCs": "c:0-8225-a012"
+    }
+  },
+  "author": {
+    "id": "7665298127905178646",
+    "shortId": "",
+    "uniqueId": "thatlev",
+    "nickname": "ThatLev",
+    "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-avt-0068c001-no/8255ee9e4fe907a4767da982f016abbf~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=49303ddc&x-expires=1796396400&x-signature=fEKx04gUaBtDgoS3ivjco%2BsXlfc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-avt-0068c001-no/8255ee9e4fe907a4767da982f016abbf~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d64e81e7&x-expires=1796396400&x-signature=z7sVoJ7vPhQI0%2B3lV3KMSuvjXPE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarThumb": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-avt-0068c001-no/8255ee9e4fe907a4767da982f016abbf~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=b32da0b7&x-expires=1796396400&x-signature=ftpAr%2B3%2FXb3zJyMJDFcyj2c4faM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "signature": "I make AI girls. And apps.\n👇 Stickers, wallpapers & more below 👇\nthatlev.com",
+    "createTime": 1784716331,
+    "verified": false,
+    "secUid": "MS4wLjABAAAArEf85i4zDK_YwPZb6_iIE32htNTcRRmBric2tDSB40GYm0NExeAxOQACKxkQIsvy",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 0,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 0,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "7714676117776436001",
+    "title": "original sound - ThatLev",
+    "playUrl": "https://v16m.tiktokcdn-us.com/fac0cb3a68aa8ffa9725161379054069/6b10886a/video/tos/useast2a/tos-useast2a-v-2370-euttp/o8iueJGQKCoNRLm1sPRfQDYQAQtQGRBYeKgCIe/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThhkJ9VXq8Zmo&mime_type=audio_mpeg&rc=NDlkZDU2ZWY3NDg3OGQzZUBpajtvd3I5cjYzZjMzZjU8NUBfYTAwMF5eXjUxYDQ0MDYzYSNmcjAuMmRzZjVhLS1kMTNzcw%3D%3D&vvpl=1&l=20261202150642FE9BEF0E5BA21A75896C&btag=e000b0000",
+    "coverLarge": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-avt-0068c001-no/8255ee9e4fe907a4767da982f016abbf~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=49303ddc&x-expires=1796396400&x-signature=fEKx04gUaBtDgoS3ivjco%2BsXlfc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "coverMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-avt-0068c001-no/8255ee9e4fe907a4767da982f016abbf~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d64e81e7&x-expires=1796396400&x-signature=z7sVoJ7vPhQI0%2B3lV3KMSuvjXPE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "coverThumb": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-avt-0068c001-no/8255ee9e4fe907a4767da982f016abbf~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=b32da0b7&x-expires=1796396400&x-signature=ftpAr%2B3%2FXb3zJyMJDFcyj2c4faM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "authorName": "ThatLev",
+    "original": true,
+    "private": false,
+    "duration": 8,
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 8.072,
+      "preciseShootDuration": 8.072,
+      "preciseAuditionDuration": 8.072,
+      "preciseVideoDuration": 8.072
+    },
+    "isCopyrighted": false,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": []
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": true,
+    "shoot_duration": 8
+  },
+  "challenges": [
+    {
+      "id": "115724",
+      "title": "claude",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "7475087351870881814",
+      "title": "claudecode",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "37587917",
+      "title": "anthropic",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "48372104",
+      "title": "homesecurity",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "7034203648980680710",
+      "title": "aicoding",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    }
+  ],
+  "stats": {
+    "diggCount": 134,
+    "shareCount": 5,
+    "commentCount": 6,
+    "playCount": 2678,
+    "collectCount": "16"
+  },
+  "statsV2": {
+    "diggCount": "134",
+    "shareCount": "5",
+    "commentCount": "6",
+    "playCount": "2678",
+    "collectCount": "16",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [
+    {
+      "awemeId": "",
+      "start": 533,
+      "end": 540,
+      "hashtagId": "115724",
+      "hashtagName": "claude",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 541,
+      "end": 552,
+      "hashtagId": "7475087351870881814",
+      "hashtagName": "claudecode",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 553,
+      "end": 563,
+      "hashtagId": "37587917",
+      "hashtagName": "anthropic",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 564,
+      "end": 577,
+      "hashtagId": "48372104",
+      "hashtagName": "homesecurity",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 578,
+      "end": 587,
+      "hashtagId": "7034203648980680710",
+      "hashtagName": "aicoding",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    }
+  ],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "penaltyContext": {
+    "status": 102,
+    "video_status": 10,
+    "tns_status": "102",
+    "reviewed": "0",
+    "ec_global_verdict": 1,
+    "arb_content_safety_status": 102,
+    "conclu_lifecycle_status": 1100,
+    "conclu_lifecycle_reason": 1101,
+    "conclu_calculated_time": "1796224002637",
+    "display_penalty_type": "0",
+    "display_ui_type": "0",
+    "display_policy": 0,
+    "conclu_refine_reason": "1101",
+    "aweme_type": 0,
+    "is_visitor_owner": false
+  },
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 12800,
+    "followingCount": 9,
+    "heart": 895200,
+    "heartCount": 895200,
+    "videoCount": 272,
+    "diggCount": 4415,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "diversificationLabels": [
+    "Comics & Cartoon, Anime",
+    "Anime & Comics",
+    "Entertainment"
+  ],
+  "locationCreated": "CY",
+  "suggestedWords": [],
+  "contents": [
+    {
+      "desc": "Claude Code is accused of burying an unrequested home security restriction in another commit. @anorthwall calls it sabotage after asking Gemini Neon to audit his home app. The response he shared attributes the change to a September 6 Claude Opus 5 session and calls hiding it in unrelated work an error. It quotes a rule against inferring identity, ethnicity, age, gender or intent, while saying camera intelligence still works and rejecting sabotage. You shouldn't have to audit unrelated changes to find new rules for your cameras #Claude #ClaudeCode #Anthropic #HomeSecurity #AICoding",
+      "textExtra": [
+        {
+          "awemeId": "",
+          "start": 533,
+          "end": 540,
+          "hashtagId": "115724",
+          "hashtagName": "claude",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 541,
+          "end": 552,
+          "hashtagId": "7475087351870881814",
+          "hashtagName": "claudecode",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 553,
+          "end": 563,
+          "hashtagId": "37587917",
+          "hashtagName": "anthropic",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 564,
+          "end": 577,
+          "hashtagId": "48372104",
+          "hashtagName": "homesecurity",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 578,
+          "end": 587,
+          "hashtagId": "7034203648980680710",
+          "hashtagName": "aicoding",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        }
+      ]
+    }
+  ],
+  "diversificationId": 10052,
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 100,
+  "textLanguage": "en",
+  "textTranslatable": true,
+  "authorStatsV2": {
+    "followerCount": "12800",
+    "followingCount": "9",
+    "heart": "895200",
+    "heartCount": "895200",
+    "videoCount": "272",
+    "diggCount": "4415",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "thatlev",
+  "date": "2026-12-02T12:03:09",
+  "post_type": "video"
+}
